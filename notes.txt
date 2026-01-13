@@ -1,6 +1,38 @@
+
 SDLC:Software development life cycle.
 There are three modes in devops:
 Waterfall Model : For 1 year working project takes 2 years.
 Agile: Monthly statrt to work.
 Devops:Daily testing and developing the coe
 Devops:	It is the process of the developing,building,deploying and testing on the same day,that can improve coordination between the teams.We use multiple tools to achieve this.
+
+
+
+Session 2:
+
+Linux:
+1)Why linux is better than windows.
+2)What is computer?The iP enabled device is called as the computer
+3)What is OS? It is the bridge between hardware and software connections.
+=============================================================
+
+Windows:
+1 Heavy graphics.
+2.More cost
+3.Its very slow.
+4.Heavy reasource consumption
+5.Performance -frequest restart
+6.Security anti virus installation is imp.
+7.Upgrade to other version is little bit lengthy
+
+Linux:
+1)It is a open source
+2)It is free of cost
+3)It has no graphics , only text
+4)It can be installed easily
+5)Runs for years without restart
+6)By default security is present
+7)Upgrade is easy
+
+Disadvantages of the Linux:
+1)Learning curve
