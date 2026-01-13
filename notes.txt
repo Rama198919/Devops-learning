@@ -1,0 +1,6 @@
+SDLC:Software development life cycle.
+There are three modes in devops:
+Waterfall Model : For 1 year working project takes 2 years.
+Agile: Monthly statrt to work.
+Devops:Daily testing and developing the coe
+Devops:	It is the process of the developing,building,deploying and testing on the same day,that can improve coordination between the teams.We use multiple tools to achieve this.
